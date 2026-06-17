@@ -1,0 +1,316 @@
+<form id="formulario">
+    <label>Nombre y Apellido:</label>
+    <input type="text" name="nombre">
+
+    <label>Numero de telefono:</label>
+    <input type="tel" name="telefono">
+    
+    <label>Correo Electrónico:</label>
+    <input type="email" name="correo">
+    
+    <label>Fecha de Entrega:</label>
+    <input type="date" name="fecha">
+    
+    <label>Descripción del problema:</label>
+    <textarea name="descripcion" rows="4" cols="50">escribe lo que le sucedio a tu dispositivo...</textarea>
+
+</form>
+
+
+<form action="formulario1" method="post">
+
+    <label>Dispositivo:</label>
+    <select name="dispositivo" id="">
+        <option value="laptop">Netbook</option>
+        <option value="desktop">Notebook</option>
+        <option value="PC/Escritorio">PC/Escritorio</option>
+        <option value="otro">Otro</option>
+    </select>
+
+
+
+    <label>Marca:</label>
+    <select name="marca" id="">
+        <option value="lenovo">Lenovo</option>
+        <option value="hp">Hp</option>
+        <option value="dell">Dell</option>
+        <option value="asus">Asus</option>
+        <option value="otro">Otro</option>
+    </select>
+
+
+    <label>Estado:</label>
+    <select name="Estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select>
+
+    <h1>Componentes Criticos:</h1>
+
+    <h1>Placa Madre</h1>
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+
+    <label for="estado"> Estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+    <label for="socket">Socket: (Ej: AM4, LGA1700)</label>
+    <input type="text" name="socket" id="socket"><br>
+
+    <label for="ranuras">Ranuras de RAM:</label>
+    <input type="number" name="ranuras" id="ranuras"><br>
+
+    <label for="soporta/compatible">RAM Soportada/Compatible:</label>
+    <input type="text" name="soporta" id="soporta"><br>
+
+    <label for="almacenamiento">Cantidad de Puertos SATA:</label>
+    <input type="number" name="almacenamiento" id="almacenamiento"><br>
+
+    <label for="NVME">Puertos NVME: (Ej: M.2, PCIe)</label>
+    <input type="number" name="nvme" id="nvme"><br>
+
+    <label for="ranurasdeexpancion">Ranuras de Expansión: (Ej: PCIe x16, PCIe x8)</label>
+    <input type="text" name="expansion" id="expansion"><br>
+
+    <label for="bateria">Batería: (Ej: CMOS)</label>
+    <select name="bateria" id="">
+        <option value="Si">Si</option>
+        <option value="No">No</option>
+    </select><br>
+    <label for="capacidadmax">Capacidad Máxima de RAM:</label>
+    <input type="text" name="capacidadmax" id="capacidadmax"><br>
+
+    <label for="habilitada">Habilitada:</label>
+    <select name="habilitada" id="habilitada">
+        <option value="Si">Si</option>
+        <option value="No">No</option>
+    </select><br>
+
+    <label for="observaciones">Observaciones de Placa Madre:</label><br>
+    <textarea name="observaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea><br>
+    <h1>Procesador</h1>
+
+
+    <label for="Marca">Marca:</label>
+    <input type="text" name="arquitectura" id="arquitectura"><br>
+
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="frecuencia" id="frecuencia"><br>
+
+    <label for="Frecuencia">Frecuencia:</label>
+    <input type="text" name="arquitectura" id="arquitectura"><br>
+    <label for="estado"> Estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+
+    <label for="observaciones">Observaciones de Procesador:</label><br>
+    <textarea name="obsevaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea>
+
+
+
+    <h1>RAM</h1>
+
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+
+    <label for="unidades"> Unidades:</label>
+    <input type="number" name="cantidad" id="cantidad"><br>
+
+    <label for="capapidad">Capacidad:</label>
+    <input type="text" name="capacidad" id="capacidad"><br>
+
+    <label for="Frecuencia">Frecuencia Hz:</label>
+    <input type="text" name="frecuencia" id="frecuencia"><br>
+
+    <label for=" tecnologia">Tipo de tecnologia DDR:</label>
+    <input type="text" name="tecnologia" id="tecnologia"><br>
+
+    <label for="observaciones">Observaciones de RAM:</label><br>
+
+    <textarea name="obsevaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea>
+
+
+
+    <h1>FUENTE DE ALIMENTACION</h1>
+
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+
+    <label for="capapidad">capacidad:</label>
+    <input type="text" name="capacidad" id="capacidad"><br>
+
+    <label for="estado"> estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+    <label for="certificada">Certificada:</label>
+    <input type="text" name="certificada" id="certificada"><br>
+    <label for="observaciones">Observaciones de Fuente de Alimentacion:</label><br>
+    <textarea name="obsevaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea>
+
+
+
+    <h1>Componentes Complementarios:</h1>
+
+    <h1>DISCO RIGIDO</h1>
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+    <label for="capacidad">capacidad:</label>
+    <input type="text" name="capacidad" id="capacidad"><br>
+
+    <label for="tipo">Tipo de Disco</label>
+
+    <select name="tipo" id="">
+        <option value="HDD">HDD</option>
+        <option value="SSD">SSD</option>
+    </select><br>
+    <label for="cantidad"> Unidades:</label>
+    <input type="number" name="cantidad" id="cantidad"><br>
+    <label for="estado"> Estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+    <label for="observaciones">Observaciones de Disco Rigido:</label><br>
+    <textarea name="obsevaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea>
+
+    <h1>PLACA DE VIDEO</h1>
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+    <label for="capacidad">capacidad:</label>
+    <input type="text" name="capacidad" id="capacidad"><br>
+    <label for="estado"> Estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+    <label for="observaciones">Observaciones de Placa de Video:</label><br>
+
+    <textarea name="obsevaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea><br>
+
+
+    <h1>TECLADO</h1>
+    <label for="Marca">Marca:</label>
+    <input type="text" name="marca" id="marca"><br>
+    <label for="Modelo">Modelo:</label>
+    <input type="text" name="modelo" id="modelo"><br>
+    <label for="estado"> Estado:</label>
+    <select name="estado" id="">
+        <option value="Excelete">Excelente</option>
+        <option value="Medio">Medio</option>
+        <option value="Critico">Critico</option>
+    </select><br>
+    <label for="observaciones">Observaciones de Teclado:</label><br>
+    <textarea name="observaciones" rows="10" cols="40">Escribe tus observaciones…
+    </textarea>
+    
+</form>
+<form>
+    <p>Una vez completado el formulario, haz clic en el botón "Enviar"</p>
+    <button type="submit">Enviar</button>
+    <body>
+        <p>Hecho por Axel Suarez 7mo 1ra<p></p>
+    </body>
+</form>
+
+</head>
+    <!DOCTYPE html>
+    <html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Relevamiento de Hardware</title>
+
+        <style>
+            body {
+                background-color: #0a0a0a;
+                color: #ffffff;
+                font-family: Arial, sans-serif;
+                margin: 20px;
+            }
+
+            form {
+                max-width: 900px;
+                margin: auto;
+                background-color: #121212;
+                padding: 25px;
+                border-radius: 15px;
+                border: 2px solid #00ccff;
+                box-shadow: 0 0 15px #00ccff;
+            }
+
+            h1 {
+                color: #00ccff;
+                text-shadow: 0 0 10px #00ccff;
+                border-bottom: 2px solid #00ccff;
+                padding-bottom: 5px;
+            }
+
+            label {
+                display: block;
+                margin-top: 12px;
+                font-weight: bold;
+            }
+
+            input,
+            select,
+            textarea {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                background-color: #1e1e1e;
+                color: white;
+                border: 1px solid #00ccff;
+                border-radius: 5px;
+                box-sizing: border-box;
+            }
+
+            button {
+                background-color: transparent;
+                color: #00ccff;
+                border: 2px solid #00ccff;
+                padding: 12px 25px;
+                border-radius: 8px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background-color: #00ccff;
+                color: black;
+            }
+        </style>
+
+    </head>
+ 
+</html>
